@@ -14,7 +14,7 @@ A collection of lightweight Windows utilities for work, research and presentatio
 
 | 工具 | 适用场景 | 系统 |
 | --- | --- | --- |
-| [会议汇报倒计时](MeetingTimer/) | 会议发言、学术答辩、课堂限时展示 | Windows 10 / 11 x64 |
+| [会议汇报倒计时](https://github.com/Karestis/Karestis-Tools/releases/tag/meeting-timer-v1.0.0) | 会议发言、学术答辩、课堂限时展示 | Windows 10 / 11 x64 |
 
 ### 会议汇报倒计时
 
