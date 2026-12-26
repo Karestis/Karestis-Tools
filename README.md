@@ -1,2 +1,33 @@
-# Karestis-Tools
-A beautiful, lightweight collection of Windows utilities.| 一个美观、轻量的 Windows 实用工具合集
+<div align="center">
+
+# Karestis Tools
+
+**轻量、美观的 Windows 实用工具合集**
+
+A collection of lightweight Windows utilities for work, research and presentations.
+
+[工具目录](#工具目录) · [版本发布](https://github.com/Karestis/Karestis-Tools/releases) · [反馈问题](https://github.com/Karestis/Karestis-Tools/issues)
+
+</div>
+
+## 工具目录
+
+| 工具 | 适用场景 | 系统 |
+| --- | --- | --- |
+| [会议汇报倒计时](MeetingTimer/) | 会议发言、学术答辩、课堂限时展示 | Windows 10 / 11 x64 |
+
+### 会议汇报倒计时
+
+演讲前选好时长，等主持人示意后，单击数字开始。倒计时悬浮在屏幕上，鼠标移开后只显示时间。最后 10 秒，数字会加速闪烁，提醒你收尾。
+
+- **快捷计时**　预设 3、5、10 分钟，也可以精确到秒。
+- **适配投影**　拖动位置，调整数字颜色、大小和背景透明度。
+- **安静提醒**　全程无声音，可关闭闪烁。
+
+[查看使用说明与源码](MeetingTimer/) · [查看已发布的下载包](https://github.com/Karestis/Karestis-Tools/releases)
+
+## 下载与反馈
+
+软件发布后，请在 Releases 中展开对应版本的 Assets，选择带有软件名称的 ZIP 包。若尚未看到版本，表示下载包暂未发布。
+
+遇到问题时，请在 Issues 中说明工具名称、Windows 版本和复现步骤。涉及投影时，请注明使用复制屏还是扩展屏。
